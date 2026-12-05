@@ -377,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1048-longest-string-chain](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1048-longest-string-chain) |
 | [2409-count-days-spent-together](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/2409-count-days-spent-together) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -697,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [1021-remove-outermost-parentheses](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -826,6 +828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [0999-available-captures-for-rook](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/0999-available-captures-for-rook) |
 | [3360-stone-removal-game](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bit Manipulation
 |  |
 | ------- |
