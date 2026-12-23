@@ -377,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1048-longest-string-chain](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1048-longest-string-chain) |
 | [1844-replace-all-digits-with-characters](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2262-total-appeal-of-a-string](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/2409-count-days-spent-together) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -424,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1025-divisor-game) |
 | [1027-longest-arithmetic-subsequence](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1048-longest-string-chain](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1048-longest-string-chain) |
+| [2262-total-appeal-of-a-string](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 ## Manacher
 |  |
 | ------- |
@@ -602,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1027-longest-arithmetic-subsequence](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1048-longest-string-chain](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1048-longest-string-chain) |
 | [1357-apply-discount-every-n-orders](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [2262-total-appeal-of-a-string](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
