@@ -1266,6 +1266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0310-minimum-height-trees](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/0310-minimum-height-trees) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [0997-find-the-town-judge](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/0997-find-the-town-judge) |
+| [1791-find-center-of-star-graph](https://github.com/ksatyasrinivasbabu2025-prog/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
